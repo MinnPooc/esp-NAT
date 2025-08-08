@@ -1,0 +1,2 @@
+source /workspaces/MinnPooc/esp32_nat_router/build/bootloader/gdbinit/symbols
+source /workspaces/MinnPooc/esp32_nat_router/build/bootloader/gdbinit/connect
